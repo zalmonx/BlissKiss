@@ -1,0 +1,38 @@
+﻿@model Blisskiss2.Models.Order
+
+<h1>Order Confirmation</h1>
+
+<h3>Order #@Model.OrderId</h3>
+<p><strong>Order Date:</strong> @Model.OrderDate.ToString("dd/MM/yyyy HH:mm:ss")</p>
+<p><strong>Shipping Method:</strong> @Model.ShippingMethod</p>
+<p><strong>Payment Method:</strong> @Model.PaymentMethod</p>
+
+<h3>Items Ordered</h3>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Items)
+        {
+            <tr>
+                <td>@item.Product.ProductName</td>
+                <td>@item.Quantity</td>
+                <td>฿@item.Product.Price</td>
+                <td>฿@(item.Quantity * item.Product.Price)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h3>Total Amount: ฿@Model.TotalAmount</h3>
+
+<!-- Button to download the receipt as PDF -->
+<form method="post" action="@Url.Action("DownloadReceipt", "Order", new { orderId = Model.OrderId })">
+    <button type="submit" class="btn btn-success">Download Receipt as PDF</button>
+</form>

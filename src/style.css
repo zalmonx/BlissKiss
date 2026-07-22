@@ -1,0 +1,500 @@
+/* Import Luxurious Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* Luxury Brand Design Tokens */
+:root {
+    --primary: #d49a89;
+    /* Rose gold / blush pink */
+    --primary-dark: #b67b6a;
+    --accent-gold: #c5a880;
+    /* Champagne gold */
+    --accent-gold-light: #f7f3ed;
+    --dark-luxury: #1e1e1e;
+    /* Deep luxury charcoal */
+    --light-bg: #FAF8F6;
+    /* Soft warm cream / ivory */
+    --card-bg: #ffffff;
+    --border-color: #e5dfd8;
+    --text-main: #333333;
+    --text-muted: #777777;
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Montserrat', sans-serif;
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --shadow-soft: 0 10px 30px rgba(30, 30, 30, 0.03);
+    --shadow-medium: 0 15px 40px rgba(30, 30, 30, 0.06);
+    --border-radius: 12px;
+}
+
+/* Base Styles */
+html {
+    font-size: 14px;
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-font {
+    font-family: var(--font-heading);
+    color: var(--dark-luxury);
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+/* Glassmorphism Navigation Bar */
+.navbar-luxury {
+    background: rgba(250, 248, 246, 0.85) !important;
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    padding: 15px 0;
+    transition: var(--transition);
+    z-index: 1050;
+}
+
+.navbar-luxury .navbar-brand {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--dark-luxury) !important;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.navbar-luxury .navbar-brand span {
+    color: var(--primary);
+}
+
+.navbar-luxury .nav-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-main) !important;
+    padding: 8px 16px !important;
+    transition: var(--transition);
+    position: relative;
+}
+
+.navbar-luxury .nav-link:hover,
+.navbar-luxury .nav-link.active {
+    color: var(--primary) !important;
+}
+
+.navbar-luxury .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 16px;
+    right: 16px;
+    height: 1px;
+    background-color: var(--primary);
+    transform: scaleX(0);
+    transition: var(--transition);
+    transform-origin: right;
+}
+
+.navbar-luxury .nav-link:hover::after,
+.navbar-luxury .nav-link.active::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Custom Premium Buttons */
+.btn-luxury {
+    background-color: var(--dark-luxury);
+    color: #ffffff !important;
+    border: 1px solid var(--dark-luxury);
+    padding: 10px 24px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-luxury:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 6px 20px rgba(212, 154, 137, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-luxury:active {
+    transform: translateY(0);
+}
+
+.btn-luxury-outline {
+    background-color: transparent;
+    color: var(--dark-luxury) !important;
+    border: 1px solid var(--border-color);
+    padding: 10px 24px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.btn-luxury-outline:hover {
+    border-color: var(--primary);
+    color: var(--primary) !important;
+    background-color: var(--accent-gold-light);
+    transform: translateY(-2px);
+}
+
+/* Forms & Inputs */
+.form-control {
+    background-color: #ffffff !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: var(--border-radius) !important;
+    padding: 12px 16px !important;
+    font-family: var(--font-body) !important;
+    font-size: 0.9rem !important;
+    color: var(--text-main) !important;
+    transition: var(--transition) !important;
+    box-shadow: none !important;
+}
+
+.form-control:focus {
+    border-color: var(--primary) !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 0 0 4px rgba(212, 154, 137, 0.1) !important;
+}
+
+label {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--dark-luxury);
+    margin-bottom: 6px;
+}
+
+/* Luxury Product Cards */
+.card-luxury {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(229, 223, 216, 0.6);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: var(--transition);
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-luxury:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-medium);
+    border-color: var(--primary);
+}
+
+.card-luxury .card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding-top: 100%;
+    /* Square Aspect Ratio */
+    background-color: #fafafa;
+}
+
+.card-luxury .card-img-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-luxury:hover .card-img-top {
+    transform: scale(1.06);
+}
+
+.card-luxury .card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.card-luxury .card-title {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.card-luxury .card-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.card-luxury .card-price {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--primary);
+    margin-top: auto;
+    margin-bottom: 16px;
+}
+
+/* Hero Section Style */
+.hero-luxury {
+    background: radial-gradient(circle at center, rgba(254, 243, 249, 0.8) 0%, rgba(249, 215, 226, 0.4) 100%);
+    border-radius: 24px;
+    padding: 80px 40px;
+    margin-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(212, 154, 137, 0.15);
+}
+
+.hero-content-luxury h1 {
+    font-size: 4.5rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--dark-luxury);
+    margin-bottom: 10px;
+}
+
+.hero-content-luxury h1 span {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.hero-content-luxury h2 {
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.hero-content-luxury p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 35px;
+    line-height: 1.7;
+}
+
+.hero-content-luxury .perfume-img-wrapper {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.hero-content-luxury .perfume-image {
+    width: 220px;
+    filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.1));
+    transition: var(--transition);
+    animation: floatAnimation 4s ease-in-out infinite;
+}
+
+.hero-content-luxury .perfume-image:hover {
+    transform: scale(1.05);
+}
+
+@keyframes floatAnimation {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Authentication Card Styles (Login / Register) */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 40px 20px;
+}
+
+.auth-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    box-shadow: var(--shadow-medium);
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    transition: var(--transition);
+}
+
+.auth-card:hover {
+    border-color: var(--primary);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.auth-header p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.auth-form-group {
+    margin-bottom: 20px;
+}
+
+/* Profile Section Styling */
+.profile-card-luxury {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    box-shadow: var(--shadow-medium);
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.profile-avatar-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.profile-avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+    box-shadow: var(--shadow-soft);
+    padding: 4px;
+    background-color: var(--white);
+}
+
+.profile-meta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.profile-meta p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+/* Footer styling */
+.footer-luxury {
+    background-color: var(--dark-luxury);
+    color: #a0a0a0;
+    padding: 30px 0;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: auto;
+}
+
+.footer-luxury a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-luxury a:hover {
+    color: #ffffff;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary);
+}
+
+/* Breadcrumbs in details page */
+.breadcrumb-item a {
+    color: var(--primary) !important;
+    text-decoration: none;
+}
+
+.breadcrumb-item.active {
+    color: var(--text-muted) !important;
+}
+
+/* Animations for SPA Transitions */
+.fade-in-section {
+    animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

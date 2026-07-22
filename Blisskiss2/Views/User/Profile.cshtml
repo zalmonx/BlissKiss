@@ -1,0 +1,43 @@
+@model Blisskiss2.Models.User
+
+@{
+    ViewData["Title"] = "User Profile";
+}
+
+<div class="container my-5">
+    <div class="profile-card-luxury">
+        <!-- Profile Picture Section -->
+        <div class="profile-avatar-wrapper">
+            @if (Model.ProfilePicturePath != null)
+            {
+                <img src="@Url.Content("~/" + Model.ProfilePicturePath)" alt="Profile Picture" class="profile-avatar" />
+            }
+            else
+            {
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="Default Profile Picture" class="profile-avatar" />
+            }
+        </div>
+
+        <!-- User Information Meta -->
+        <div class="profile-meta">
+            <h2>@Model.Name</h2>
+            <p><i class="fa-regular fa-envelope me-1"></i> @Model.Email</p>
+        </div>
+
+        <!-- Upload Photo Form -->
+        <div class="card p-4 border-0 bg-light rounded-4 mb-4 text-start mx-auto" style="max-width: 450px;">
+            <form method="post" enctype="multipart/form-data" asp-action="UploadProfilePicture">
+                <div class="mb-3">
+                    <label for="ProfilePic" class="form-label font-weight-600">Update Profile Picture</label>
+                    <input type="file" name="ProfilePic" id="ProfilePic" class="form-control" required />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Upload Image</button>
+            </form>
+        </div>
+
+        <!-- Logout Action Button -->
+        <form method="post" asp-action="Logout" asp-controller="User" class="d-inline-block">
+            <button type="submit" class="btn-luxury-outline"><i class="fa-solid fa-arrow-right-from-bracket me-1"></i> Sign Out</button>
+        </form>
+    </div>
+</div>

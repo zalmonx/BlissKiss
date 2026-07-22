@@ -1,0 +1,75 @@
+@model Blisskiss2.Models.User
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="auth-container">
+    <div class="auth-card" style="max-width: 520px;">
+        <div class="auth-header">
+            <h2>Register</h2>
+            <p>Join Bliss Kiss today to explore our exclusive collections.</p>
+        </div>
+
+        <form method="post" asp-action="Register" enctype="multipart/form-data">
+            <div class="auth-form-group">
+                <label asp-for="Name">Full Name</label>
+                <input asp-for="Name" class="form-control" placeholder="John Doe" required />
+                <span asp-validation-for="Name" class="text-danger small"></span>
+            </div>
+            
+            <div class="auth-form-group mt-3">
+                <label asp-for="Email">Email Address</label>
+                <input asp-for="Email" class="form-control" placeholder="yourname@example.com" required />
+                <span asp-validation-for="Email" class="text-danger small"></span>
+            </div>
+            
+            <div class="auth-form-group mt-3">
+                <label asp-for="PasswordHash">Password</label>
+                <div class="input-group">
+                    <input asp-for="PasswordHash" class="form-control" id="password" type="password" placeholder="••••••••" required />
+                    <button type="button" class="btn btn-outline-secondary" onclick="togglePassword('password', this)">
+                        <i class="fa fa-eye"></i>
+                    </button>
+                </div>
+                <span asp-validation-for="PasswordHash" class="text-danger small"></span>
+            </div>
+            
+            <div class="auth-form-group mt-3">
+                <label asp-for="PasswordConfirmation">Confirm Password</label>
+                <div class="input-group">
+                    <input asp-for="PasswordConfirmation" class="form-control" id="confirmPassword" type="password" placeholder="••••••••" required />
+                    <button type="button" class="btn btn-outline-secondary" onclick="togglePassword('confirmPassword', this)">
+                        <i class="fa fa-eye"></i>
+                    </button>
+                </div>
+                <span asp-validation-for="PasswordConfirmation" class="text-danger small"></span>
+            </div>
+            
+            <button type="submit" class="btn-luxury w-100 mt-4">Register</button>
+        </form>
+
+        <div class="text-center mt-4">
+            <p class="mb-0 text-muted small">Already have an account? <a href="/User/Login" style="color: var(--primary); text-decoration: none; font-weight: 500;">Sign In Here</a></p>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<script>
+    function togglePassword(fieldId, button) {
+        const passwordField = document.getElementById(fieldId);
+        const isPassword = passwordField.type === "password";
+
+        // เปลี่ยนชนิดของ input
+        passwordField.type = isPassword ? "text" : "password";
+
+        // เปลี่ยนไอคอน
+        const icon = button.querySelector("i");
+        icon.classList.toggle("fa-eye-slash", isPassword);
+        icon.classList.toggle("fa-eye", !isPassword);
+    }
+</script>

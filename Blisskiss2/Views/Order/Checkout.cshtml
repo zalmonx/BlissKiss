@@ -1,0 +1,51 @@
+﻿@model Blisskiss2.Models.PaymentViewModel
+
+<h1>Checkout</h1>
+
+<h3>Your Cart</h3>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.CartItems)
+        {
+            <tr>
+                <td>@item.Product.ProductName</td>
+                <td>@item.Quantity</td>
+                <td>฿@item.Product.Price</td>
+                <td>฿@(item.Quantity * item.Product.Price)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h3>Total: ฿@Model.TotalAmount</h3>
+
+<form asp-controller="Order" asp-action="PlaceOrder" method="post">
+    <h3>Shipping Address</h3>
+    <div class="mb-3">
+        <label for="address" class="form-label">Address</label>
+        <textarea id="address" name="ShippingAddress" class="form-control" required></textarea>
+    </div>
+
+    <h3>Shipping Method</h3>
+    <div class="mb-3">
+        <input type="radio" name="ShippingMethod" value="Standard" checked /> Standard (Free)
+        <input type="radio" name="ShippingMethod" value="Express" /> Express (+30 THB)
+        <input type="radio" name="ShippingMethod" value="Premium" /> Premium (+70 THB)
+    </div>
+
+    <h3>Payment Method</h3>
+    <div class="mb-3">
+        <input type="radio" name="PaymentMethod" value="CreditCard" checked /> Credit Card
+        <input type="radio" name="PaymentMethod" value="CashOnDelivery" /> Cash on Delivery
+    </div>
+
+    <button type="submit" class="btn btn-primary">Place Order</button>
+</form>

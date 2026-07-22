@@ -1,0 +1,57 @@
+@model Blisskiss2.Models.Product
+
+@{
+    ViewData["Title"] = Model.ProductName;
+}
+
+<div class="container my-5">
+    <div class="row g-5 align-items-center">
+        <!-- Left Column: Product Image -->
+        <div class="col-md-5">
+            <div class="shadow-sm rounded-4 overflow-hidden border bg-white p-3">
+                <img src="@Model.ImagePath" alt="@Model.ProductName" class="img-fluid w-100 rounded-3" style="object-fit: cover; max-height: 480px;" />
+            </div>
+        </div>
+        
+        <!-- Right Column: Product Details & Form -->
+        <div class="col-md-7">
+            <nav aria-label="breadcrumb" class="mb-3">
+                <ol class="breadcrumb bg-transparent p-0 mb-0">
+                    <li class="breadcrumb-item"><a href="/" style="color: var(--primary); text-decoration: none;">Home</a></li>
+                    <li class="breadcrumb-item"><a href="/Product" style="color: var(--primary); text-decoration: none;">Products</a></li>
+                    <li class="breadcrumb-item active text-muted" aria-current="page">@Model.ProductName</li>
+                </ol>
+            </nav>
+            
+            <h1 class="brand-font display-4 mb-2" style="font-size: 2.8rem;">@Model.ProductName</h1>
+            <p class="text-uppercase tracking-wider text-muted small mb-4" style="letter-spacing: 0.1em;">Category: @(Model.Category ?? "Fragrance")</p>
+            
+            <h3 class="mb-4 font-weight-700" style="color: var(--primary); font-family: var(--font-body); font-size: 1.8rem;">฿@Model.Price</h3>
+            
+            <div class="border-top border-bottom py-4 mb-4">
+                <h5 class="text-uppercase small font-weight-600 text-muted mb-2">Description</h5>
+                <p class="mb-0 text-secondary" style="font-size: 0.95rem; line-height: 1.7;">@Model.Description</p>
+            </div>
+            
+            <form asp-action="AddToCart" asp-controller="Cart" method="post" class="mt-2">
+                <input type="hidden" name="productId" value="@Model.ProductId" />
+                <div class="row align-items-end g-3">
+                    <div class="col-sm-4 col-md-3">
+                        <label class="form-label text-uppercase font-weight-600 text-muted small" style="font-size: 0.75rem;">Quantity</label>
+                        <input type="number" name="quantity" value="1" min="1" class="form-control text-center" />
+                    </div>
+                    <div class="col-sm-8 col-md-4">
+                        <button type="submit" class="btn-luxury w-100 py-3"><i class="fa-solid fa-bag-shopping me-2"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </form>
+            
+            @if (TempData["Error"] != null)
+            {
+                <div class="alert alert-danger mt-4 py-2 small">
+                    <i class="fa-solid fa-triangle-exclamation me-2"></i> @TempData["Error"]
+                </div>
+            }
+        </div>
+    </div>
+</div>

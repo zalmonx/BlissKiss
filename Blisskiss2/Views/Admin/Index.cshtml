@@ -1,0 +1,53 @@
+﻿@model IEnumerable<Blisskiss2.Models.Product>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-warning">No products available.</div>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>@Html.DisplayNameFor(model => model.ProductName)</th>
+                <th>@Html.DisplayNameFor(model => model.Description)</th>
+                <th>@Html.DisplayNameFor(model => model.Price)</th>
+                <th>@Html.DisplayNameFor(model => model.Category)</th>
+                <th>@Html.DisplayNameFor(model => model.ImagePath)</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var product in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => product.ProductName)</td>
+                    <td>@Html.DisplayFor(modelItem => product.Description)</td>
+                    <td>@Html.DisplayFor(modelItem => product.Price)</td>
+                    <td>@Html.DisplayFor(modelItem => product.Category)</td>
+                    <td>@Html.DisplayFor(modelItem => product.ImagePath)</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@product.ProductId">Edit</a> |
+                        <a asp-action="Details" asp-route-id="@product.ProductId">Details</a> |
+                        <a asp-action="Delete" asp-route-id="@product.ProductId">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"]
+    </div>
+}

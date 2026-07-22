@@ -1,0 +1,93 @@
+﻿@model Blisskiss2.Models.PaymentViewModel
+
+<h1>Checkout</h1>
+
+<h3>Your Cart</h3>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.CartItems)
+        {
+            <tr>
+                <td>@item.Product.ProductName</td>
+                <td>@item.Quantity</td>
+                <td>฿@item.Product.Price</td>
+                <td>฿@(item.Quantity * item.Product.Price)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h3>Total: ฿@Model.TotalAmount</h3>
+
+<!-- ฟอร์มสำหรับกรอกที่อยู่และเลือกวิธีจัดส่ง/ชำระเงิน -->
+<form method="post" action="@Url.Action("ProcessPayment", "Cart")">
+    <h3>Shipping Address</h3>
+    <div class="mb-3">
+        <label for="address" class="form-label">Address</label>
+        <textarea id="address" name="ShippingAddress" class="form-control" required></textarea>
+    </div>
+
+    <h3>Shipping Method</h3>
+    <div class="mb-3">
+        <input type="radio" name="ShippingMethod" value="Standard" checked /> Standard (Free)
+        <input type="radio" name="ShippingMethod" value="Express" /> Express (+30 THB)
+        <input type="radio" name="ShippingMethod" value="Premium" /> Premium (+70 THB)
+    </div>
+
+    <h3>Payment Method</h3>
+    <div class="mb-3">
+        <input type="radio" name="PaymentMethod" value="CashOnDelivery" checked /> Cash On Delivery
+        <input type="radio" name="PaymentMethod" value="PromptPay" id="PromptPay" /> PromptPay
+        <input type="radio" name="PaymentMethod" value="MobileBanking" id="mobileBanking" /> Mobile Banking
+    </div>
+
+    <!-- ส่วน QR Code สำหรับ PromptPay -->
+    <div id="qrCodeSection" style="display: none; margin-top: 20px;">
+        <h4>PromptPay QR Code</h4>
+        <p>Scan the QR Code below to make your payment:</p>
+        <img src="/images/QR.jpg" alt="PromptPay QR Code" style="width: 200px;" />
+    </div>
+
+    <!-- ข้อมูลสำหรับ Mobile Banking -->
+    <div id="mobileBankingSection" style="display: none; margin-top: 20px;">
+        <h4>Mobile Banking Details</h4>
+        <p>Please use the following information to complete your payment:</p>
+        <ul>
+            <li>Bank Name: Example Bank</li>
+            <li>Account Number: 123-456-789</li>
+            <li>Account Name: Example Name</li>
+            <li>Amount: ฿@Model.TotalAmount</li>
+        </ul>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Confirm and Place Order</button>
+</form>
+
+
+<script>
+    document.querySelectorAll('input[name="PaymentMethod"]').forEach(function (element) {
+        element.addEventListener('change', function () {
+            var qrCodeSection = document.getElementById('qrCodeSection');
+            var mobileBankingSection = document.getElementById('mobileBankingSection');
+
+            if (document.getElementById('PromptPay').checked) {
+                qrCodeSection.style.display = 'block';  // แสดง QR Code
+                mobileBankingSection.style.display = 'none';  // ซ่อน Mobile Banking
+            } else if (document.getElementById('mobileBanking').checked) {
+                qrCodeSection.style.display = 'none';  // ซ่อน QR Code
+                mobileBankingSection.style.display = 'block';  // แสดงข้อมูล Mobile Banking
+            } else {
+                qrCodeSection.style.display = 'none';  // ซ่อน QR Code
+                mobileBankingSection.style.display = 'none';  // ซ่อนข้อมูล Mobile Banking
+            }
+        });
+    });
+</script>

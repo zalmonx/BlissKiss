@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Blisskiss2.Models.CartItem>
+
+<h1>Cart</h1>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Product.ProductName</td>
+                <td>
+                    <!-- ปุ่มเพิ่มจำนวนสินค้า -->
+                    <a href="@Url.Action("Add", "Cart", new { productId = item.ProductId, quantity = 1 })" class="btn btn-success btn-sm">+</a>
+                    @item.Quantity
+                    <!-- ปุ่มลดจำนวนสินค้า -->
+                    @if (item.Quantity > 1)
+                    {
+                        <a href="@Url.Action("Remove", "Cart", new { id = item.CartItemId })" class="btn btn-warning btn-sm">-</a>
+                    }
+                </td>
+                <td>฿@item.Product.Price</td>
+                <td>฿@(item.Quantity * item.Product.Price)</td>
+                <td>
+                    <!-- ปุ่มลบสินค้า -->
+                    <form asp-action="Remove" method="post">
+                        <input type="hidden" name="id" value="@item.CartItemId" />
+                        <button class="btn btn-danger">Remove</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.Any())
+{
+    <a class="btn btn-primary" asp-action="Checkout">Proceed to Payment</a>
+}
+else
+{
+    <p>Your cart is empty.</p>
+}

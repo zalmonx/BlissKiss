@@ -1,0 +1,477 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Blisskiss2.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Blisskiss2.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\css\\login.css",
+      "PackagePath": "staticwebassets\\css\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\6f61a0e46a8a6f70e1b8036b7fce77d5.jpg",
+      "PackagePath": "staticwebassets\\images\\6f61a0e46a8a6f70e1b8036b7fce77d5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\8ecce33fc1578d488a5aed10777f53d1.jpg",
+      "PackagePath": "staticwebassets\\images\\8ecce33fc1578d488a5aed10777f53d1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\9c42a2f9a54386a30a2b0397d2070c3d00cec3dbbd557-zrxJNS_fw658.webp",
+      "PackagePath": "staticwebassets\\images\\9c42a2f9a54386a30a2b0397d2070c3d00cec3dbbd557-zrxJNS_fw658.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\102526.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\102526.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\11906053_4853336.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\11906053_4853336.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\14350797_5470877.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\14350797_5470877.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\14646176_5497934.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\14646176_5497934.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\16174441_job503-wit-032.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\16174441_job503-wit-032.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\16326565_rm222batch5-kul-24.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\16326565_rm222batch5-kul-24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\8fc53fc5d0336c5eec2921c0033e33fc.png",
+      "PackagePath": "staticwebassets\\images\\Background\\8fc53fc5d0336c5eec2921c0033e33fc.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\milad-fakurian-UiiHVEyxtyA-unsplash.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\milad-fakurian-UiiHVEyxtyA-unsplash.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\peakpx.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\peakpx.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Background\\purple-surface-minimal.jpg",
+      "PackagePath": "staticwebassets\\images\\Background\\purple-surface-minimal.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Cid Kagenou - The Eminence In Shadow.jpg",
+      "PackagePath": "staticwebassets\\images\\Cid Kagenou - The Eminence In Shadow.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\IMG_1952.png",
+      "PackagePath": "staticwebassets\\images\\IMG_1952.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Layla.jpg",
+      "PackagePath": "staticwebassets\\images\\Layla.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\QR.jpg",
+      "PackagePath": "staticwebassets\\images\\QR.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Screenshot 2024-10-29 192454.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot 2024-10-29 192454.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\Screenshot_20230814_001806_TikTok.jpg",
+      "PackagePath": "staticwebassets\\images\\Screenshot_20230814_001806_TikTok.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\aespa_logo_by_misscatievipbekah_de80nrf-fullview.png",
+      "PackagePath": "staticwebassets\\images\\aespa_logo_by_misscatievipbekah_de80nrf-fullview.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\462519092_526708700215377_3056742380598308416_n.jpg",
+      "PackagePath": "staticwebassets\\images\\profile\\462519092_526708700215377_3056742380598308416_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\463138998_122180634440210243_5383671377856829660_n.jpg",
+      "PackagePath": "staticwebassets\\images\\profile\\463138998_122180634440210243_5383671377856829660_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\465572273_1222620168792783_1909912679648990683_n.jpg",
+      "PackagePath": "staticwebassets\\images\\profile\\465572273_1222620168792783_1909912679648990683_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\8ecce33fc1578d488a5aed10777f53d1.jpg",
+      "PackagePath": "staticwebassets\\images\\profile\\8ecce33fc1578d488a5aed10777f53d1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Cid Kagenou - The Eminence In Shadow.jpg",
+      "PackagePath": "staticwebassets\\images\\profile\\Cid Kagenou - The Eminence In Shadow.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Screenshot 2024-10-28 170611.png",
+      "PackagePath": "staticwebassets\\images\\profile\\Screenshot 2024-10-28 170611.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Screenshot 2024-10-28 190623.png",
+      "PackagePath": "staticwebassets\\images\\profile\\Screenshot 2024-10-28 190623.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Screenshot 2024-10-29 192454.png",
+      "PackagePath": "staticwebassets\\images\\profile\\Screenshot 2024-10-29 192454.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Screenshot 2024-11-01 020732.png",
+      "PackagePath": "staticwebassets\\images\\profile\\Screenshot 2024-11-01 020732.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Screenshot 2024-11-06 200747.png",
+      "PackagePath": "staticwebassets\\images\\profile\\Screenshot 2024-11-06 200747.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\Screenshot 2024-11-22 011926.png",
+      "PackagePath": "staticwebassets\\images\\profile\\Screenshot 2024-11-22 011926.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\profile\\e3d8a78e681569a4933889be1f4b77a7.jpg",
+      "PackagePath": "staticwebassets\\images\\profile\\e3d8a78e681569a4933889be1f4b77a7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\0d0a605fe274c77963da7b966862ca50-removebg-preview.png",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\0d0a605fe274c77963da7b966862ca50-removebg-preview.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\2_bba73563-523a-40e3-803c-a58496fd93bf.webp",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\2_bba73563-523a-40e3-803c-a58496fd93bf.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\4_35efe1c5-270a-4dc9-baf4-60d61a2c2e06.webp",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\4_35efe1c5-270a-4dc9-baf4-60d61a2c2e06.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\IMG_3175.webp",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\IMG_3175.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\MonBelAmour.png",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\MonBelAmour.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\download.jpg",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\download.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\ดอกไม้\\l_Stilte-Rouwboeket-500810108.png",
+      "PackagePath": "staticwebassets\\images\\ดอกไม้\\l_Stilte-Rouwboeket-500810108.png"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\2023091508555493984.jpg",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\2023091508555493984.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\561266-00-perfume-miss-and-kiss-perfume.jpg",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\561266-00-perfume-miss-and-kiss-perfume.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\C099600458_DIN_1665x1800.webp",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\C099600458_DIN_1665x1800.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\S72a46962d7a541c89b3435da443cd241S.jpg_960x960q80.jpg_.webp",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\S72a46962d7a541c89b3435da443cd241S.jpg_960x960q80.jpg_.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\Y0996080_C099600080_E01_GHC.webp",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\Y0996080_C099600080_E01_GHC.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\Y0996154_C099600154_E01_GHC_800x.webp",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\Y0996154_C099600154_E01_GHC_800x.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\louis-vuitton-city-of-stars---LP0282_PM1_Side view.jpg",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\louis-vuitton-city-of-stars---LP0282_PM1_Side view.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\louis-vuitton-spell-on-you--LP0212_PM1_Side view.jpg",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\louis-vuitton-spell-on-you--LP0212_PM1_Side view.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\louis-vuitton-travel-spray-coeur-battant--LP0155_PM1_Interior view.webp",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\louis-vuitton-travel-spray-coeur-battant--LP0155_PM1_Interior view.webp"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\น้ำหอม\\perfume-01m.jpg",
+      "PackagePath": "staticwebassets\\images\\น้ำหอม\\perfume-01m.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\images\\༆ Lᴀʏʟᴀ Wᴀʟʟᴘᴀᴘᴇʀ \uD83C\uDF19✨ ۞.jpg",
+      "PackagePath": "staticwebassets\\images\\༆ Lᴀʏʟᴀ Wᴀʟʟᴘᴀᴘᴇʀ \uD83C\uDF19✨ ۞.jpg"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\js\\scripts.js",
+      "PackagePath": "staticwebassets\\js\\scripts.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\bothk\\source\\repos\\Blisskiss2\\Blisskiss2\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Blisskiss2.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Blisskiss2.props",
+      "PackagePath": "build\\Blisskiss2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Blisskiss2.props",
+      "PackagePath": "buildMultiTargeting\\Blisskiss2.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Blisskiss2.props",
+      "PackagePath": "buildTransitive\\Blisskiss2.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
